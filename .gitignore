@@ -1,0 +1,74 @@
+## .NET Core
+bin/
+obj/
+*.user
+*.userprefs
+*.lock.json
+*.deps.json
+*.cache
+*.suo
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+*.pfx
+*.publishsettings
+**/Properties/launchSettings.json
+
+## Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+
+## Visual Studio
+.vs/
+.vscode/
+*.swp
+*.sln
+*.csproj.user
+
+## Logs
+logs/
+*.log
+*.htm
+*.html
+
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Environment files
+.env
+appsettings.Development.json
+
+## Coverage files
+*.coverage
+*.coverage.xml
+*.coverlet
+
+## Package files
+*.nupkg
+*.snupkg
+
+## Publish files
+*.pubxml
+*.pubxml.user
+publish/
+
+## Mac OS
+.DS_Store
+__pycache__/
+*.pyc
+
+## Linux
+*.tmp
+*.temp
